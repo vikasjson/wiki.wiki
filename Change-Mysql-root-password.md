@@ -29,10 +29,10 @@ So to reset the root password, you still start mySQL with --skip-grant-tables op
 ``` mysql -u root ```
 
 5. Update the root user password with these mysql commands
-``` mysql> UPDATE mysql.user SET authentication_string = PASSWORD('MyNewPassword')
+ mysql> UPDATE mysql.user SET authentication_string = PASSWORD('MyNewPassword')
     -> WHERE User = 'root' AND Host = 'localhost';
 mysql> FLUSH PRIVILEGES;
-mysql> quit ```
+mysql> quit 
 
 *** Edit ***
 As mentioned my shokulei in the comments, for 5.7.6 and later, you should use 
