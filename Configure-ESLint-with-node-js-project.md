@@ -1,5 +1,8 @@
 ## Eslint configuration 
 
+![Alt Text](https://s.gravatar.com/avatar/7fd8005cf64d65b427d15f61f6dc9b23?s=50&d=retro) 
+# ESLint
+
 Setp 1: Install Eslint on root of your project directory using below command - For more info [Visit Here](https://www.npmjs.com/package/eslint)
 ```     
         $ npm install eslint --save-dev
@@ -45,3 +48,4 @@ Step 4: Now install eslint-config-airbnb-base using below command for more info 
 Step 5: Now go to your Webstorm IDE/Or another IDE "Settings" you are using for development and search the plugin 
         Eslint and enable it.
         
+## ***************** Congratulation Eslint Configured *****************
