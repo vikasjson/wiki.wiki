@@ -37,9 +37,10 @@ Step 3: Paste the below code to the .eslintrc file -
 }
 
 ```
-Step 4: Now install eslint-config-airbnb-base using below command for more info [Visit Here](https://www.npmjs.com/package/eslint-config-airbnb-base) 
+Step 4: Now install eslint-config-airbnb-base and eslint-config-airbnb using below command for more info [Visit Here](https://www.npmjs.com/package/eslint-config-airbnb-base) 
 
 ```
+     npm install eslint-config-airbnb --save-dev
      npx install-peerdeps --dev eslint-config-airbnb-base  
       
       It requires npm 5+
