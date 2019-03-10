@@ -126,7 +126,7 @@ sudo service iptables save
 sudo systemctl restart iptables
 ```
 
-**Disable SELinux by following below url**
+**Important Note: Disable SELinux by following below url**
 ```sh
 https://linuxize.com/post/how-to-disable-selinux-on-centos-7/
 ```
