@@ -126,6 +126,11 @@ sudo service iptables save
 sudo systemctl restart iptables
 ```
 
+** Disable SELinux by following below url **
+```sh
+https://linuxize.com/post/how-to-disable-selinux-on-centos-7/
+```
+
 **27: get repo file**
 ```sh
 wget http://dev.mysql.com/get/mysql57-community-release-el7-7.noarch.rpm
