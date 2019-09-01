@@ -1,5 +1,6 @@
 ```
-Before installing the ""phpMyAdmin"" ensure that ** php ** and ** php-fpm ** is installed to your server
+Before installing the ""phpMyAdmin"" ensure that php and php-fpm
+is installed to your server
 ``` 
 
 
