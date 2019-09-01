@@ -18,4 +18,10 @@ sudo yum install certbot-nginx
 ```
 sudo certbot certonly --nginx
 ```
+
+#### Step 4: Show How many certificate installed for which domain.
+```
+certbot certificates
+```
+
 ## Thanks 
