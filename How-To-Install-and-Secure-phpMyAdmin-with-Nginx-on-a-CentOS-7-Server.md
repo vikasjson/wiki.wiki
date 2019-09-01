@@ -13,3 +13,49 @@ We can install that now by typing:
 ```
 sudo yum install epel-release
 ```
+#### Step 2: Install phpMyAdmin
+
+```
+sudo yum install phpmyadmin
+```
+#### step 3: Nginx conf file settings.
+
+```
+server {
+  listen  80;
+  server_name db.shoppre.com;
+
+  root   /usr/share/phpMyAdmin;
+  index  index.php index.html;
+
+  access_log /var/log/nginx/access.log;
+  error_log /var/log/nginx/error.log;
+
+  client_max_body_size 20M;
+  location / {
+    try_files $uri $uri/ /index.php?$args;
+  }
+
+  location ~ \.php$ {
+    try_files $uri =404;
+    include /etc/nginx/fastcgi_params;
+    fastcgi_pass  127.0.0.1:9000;
+    fastcgi_index   index.php;
+    fastcgi_param PHP_VALUE "upload_max_filesize=128M \n post_max_size=128M";
+    fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+    fastcgi_buffer_size 16k;
+    fastcgi_buffers 4 16k;
+   }
+}
+```
+
+#### Step 4: Restart php-fpm and nginx.
+
+```
+sudo systemctl restart php-fpm
+sudo systemctl restart nginx
+```
+
+#### Step 5: Goto your domain like https://server_domain_or_IP/phpMyAdmin and check phpMyAdmin.
+
+#### Thanks
