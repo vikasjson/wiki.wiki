@@ -23,7 +23,7 @@ sudo yum install phpmyadmin
 ```
 server {
   listen  80;
-  server_name db.shoppre.com;
+  server_name abc.example.com;
 
   root   /usr/share/phpMyAdmin;
   index  index.php index.html;
