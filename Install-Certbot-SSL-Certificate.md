@@ -32,4 +32,27 @@ sudo certbot certificates
 sudo openssl dhparam -out /etc/ssl/certs/dhparam.pem 2048
 ```
 
+> This will take a while, up to a few minutes. When it’s done, open up the Nginx config file that contains your server block. In our example, it’s the default config file:
+
+#### Step 6: Check ssl setting added to your nginx domain conf file or not if added then skip below setps otherwise follow below steps
+
+```
+sudo nano /etc/nginx/nginx.conf
+```
+> Paste the following line anywhere within the ```server``` block:
+
+```
+ssl_dhparam /etc/ssl/certs/dhparam.pem;
+```
+
+#### Step 7: Save the file and quit your editor, then verify the configuration:
+
+```
+sudo nginx -t
+```
+#### Step 8: If you have no errors, reload Nginx:
+
+```
+sudo systemctl reload nginx
+```
 ## Thanks 
