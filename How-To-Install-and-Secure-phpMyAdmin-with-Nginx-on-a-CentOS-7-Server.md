@@ -1,4 +1,6 @@
-### Before installing the ``` phpMyAdmin ``` ensure that ```php``` and ```php-fpm``` is installed to your server 
+```
+Before installing the ** phpMyAdmin ** ensure that ** php ** and ** php-fpm ** is installed to your server
+``` 
 
 
 #### Step 1: Install Extra Packages for Enterprise Linux.
