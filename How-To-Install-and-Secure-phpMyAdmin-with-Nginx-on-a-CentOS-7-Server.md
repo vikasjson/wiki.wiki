@@ -56,6 +56,6 @@ sudo systemctl restart php-fpm
 sudo systemctl restart nginx
 ```
 
-#### Step 5: Goto your domain like https://server_domain_or_IP/phpMyAdmin and check phpMyAdmin.
+#### Step 5: Goto browser and type your domain like https://server_domain_or_IP/phpMyAdmin and check phpMyAdmin.
 
 #### Thanks
