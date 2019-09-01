@@ -30,15 +30,18 @@ The user table structure has changed.
    mysql -u root 
 
 5. Update the root user password with these mysql commands
- mysql> UPDATE mysql.user SET authentication_string = PASSWORD('MyNewPassword')
-    -> WHERE User = 'root' AND Host = 'localhost';
+ mysql> UPDATE mysql.user SET authentication_string = PASSWORD('MyNewPassword') WHERE User = 'root' AND Host = 'localhost';
 mysql> FLUSH PRIVILEGES;
-mysql> quit 
 
 *** Edit ***
+
 As mentioned my shokulei in the comments, for 5.7.6 and later, you should use 
-   mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass';
+
+mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass';
+
    Or you'll get a warning
+
+mysql> quit 
 
 6. Stop mysql
    systemctl stop mysqld
