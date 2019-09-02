@@ -22,7 +22,8 @@
 ```
 Goto nginx conf file 
 sudo nano /etc/nginx/nginx.conf
-and update the user from nginx to your server user which you have created in your server machine or give root user.
+and update the user from nginx to your server user which you have created
+in your server machine or give root user.
 ```
 
 ### Thanks
