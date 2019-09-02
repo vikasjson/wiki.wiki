@@ -13,3 +13,16 @@
 | --- | --- | --- | --- |
 | A | example.com | server_ip_address | Auto |
 | A | www | server_ip_address |Auto |
+
+#### Step 4: Create an Nginx conf file and give the domain and add required configuration.
+
+#### Step 5: Goto browser and hit your domain.
+
+## Imortant Note: After hitting the domain to brower if its giving the ```403 Error``` then follow the below.
+```
+Goto nginx conf file 
+sudo nano /etc/nginx/nginx.conf
+and update the user from nginx to your server user which you have created in your server machine or give root user.
+```
+
+### Thanks
