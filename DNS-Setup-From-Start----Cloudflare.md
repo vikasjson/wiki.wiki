@@ -12,4 +12,4 @@
 | Record Type | Name | IP Address | TTL |
 | --- | --- | --- | --- |
 | A | example.com | server_ip_address | Auto |
-| A | www | |server_ip_address |Auto |
+| A | www | server_ip_address |Auto |
