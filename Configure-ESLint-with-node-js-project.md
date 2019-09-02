@@ -49,4 +49,4 @@ Step 4: Now install eslint-config-airbnb-base and eslint-config-airbnb using bel
 Step 5: Now go to your Webstorm IDE/Or another IDE "Settings" you are using for development and search the plugin 
         Eslint and enable it.
         
-## ***************** Congratulation Eslint Configured *****************
+## ***************** Thanks *****************
