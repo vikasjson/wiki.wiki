@@ -8,6 +8,7 @@
 
 #### Step 3: Create a hosting in some hosting provider companies like Google Cloud, Digital Ocean, Linode, Amazon AWS etc.
 > After creating hosting create an instance with your required configuration. Once the instance is created it will give you an external IP Address. Create these 2 records with that IP in Cloudflare.
+
 | Record Type | Name | TTL |
 | --- | --- | --- |
 | A | example.com | Auto |
