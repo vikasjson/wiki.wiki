@@ -30,6 +30,7 @@ Basic server setup in Linode
     sudo sed -i '/#PermitRootLogin yes/c\PermitRootLogin no' /etc/ssh/sshd_config
     sudo systemctl restart sshd
 
+12.1. 
     Edit ssh config: 
        sudo nano /etc/ssh/sshd_config
     Change this line:
