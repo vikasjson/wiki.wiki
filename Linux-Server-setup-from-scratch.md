@@ -29,6 +29,16 @@ Basic server setup in Linode
 12. 
     sudo sed -i '/#PermitRootLogin yes/c\PermitRootLogin no' /etc/ssh/sshd_config
     sudo systemctl restart sshd
+
+    Edit ssh config: 
+       sudo nano /etc/ssh/sshd_config
+    Change this line:
+       PasswordAuthentication no
+    to
+       PasswordAuthentication yes
+    Restart daemon: 
+    sudo systemctl restart sshd
+
 ```
 
 **Now exit from root prompt and login as pulse user**
