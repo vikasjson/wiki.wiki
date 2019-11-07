@@ -15,8 +15,10 @@ Install yum-utils if it is not already installed.
 
 ### Enable the Remo repository for PHP 7.2:
 
-```yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
+```
+   yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
    yum-config-manager --enable remi-php72
+
 ```
 
 Once you are done with these steps, you can go ahead and install PHP 7.2 
