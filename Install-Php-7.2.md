@@ -58,3 +58,8 @@ Zend Engine v3.2.0, Copyright (c) 1998-2018 Zend Technologies
 #### Install Php-fpm
 
 ``` yum --enablerepo=remi-php72 install php-fpm ```
+
+#### Install Composer - Prefer the below article
+```
+https://linuxize.com/post/how-to-install-and-use-composer-on-centos-7/
+```
