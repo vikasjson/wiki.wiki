@@ -1,3 +1,3 @@
 # Installing Elastic Search to centos machine
 
-![Alt Text](https://marketplace.abantecart.com/image/thumbnails/1a/7e/main_image_jpg-108520-750x400.jpg)
+![Alt Text](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiOtKuhkffiOmJvkd577o_A2mw89XQ3W0NIi47IgN52WsAZycJ9Q&s)
