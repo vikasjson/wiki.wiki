@@ -68,6 +68,9 @@ sudo hostname nmysql1.shoppre.com
 
 ```sh
 sudo yum install git -y
+
+#### For git installation > v2.0 
+- [https://stackoverflow.com/questions/21820715/how-to-install-latest-version-of-git-on-centos-7-x-6-x](https://stackoverflow.com/questions/21820715/how-to-install-latest-version-of-git-on-centos-7-x-6-x)
 git config --global user.name "$USER $(hostname)"
 git config --global user.email "$USER@$(hostname)"
 ```
