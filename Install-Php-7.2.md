@@ -63,3 +63,15 @@ Zend Engine v3.2.0, Copyright (c) 1998-2018 Zend Technologies
 ```
 https://linuxize.com/post/how-to-install-and-use-composer-on-centos-7/
 ```
+
+
+#### For Php-xml extension for Laravel if you are getting error for php-xml then install to your linux server
+```
+sudo yum install php-xml
+```
+
+
+#### For php-mbstring extension for Laravel if you are getting error for php-mbstring then install to your linux server
+```
+sudo yum install php-mbstring
+```
