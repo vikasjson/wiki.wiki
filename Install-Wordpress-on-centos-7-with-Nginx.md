@@ -1,6 +1,6 @@
 ### Please follow the below steps to Install Wordpress on Nginx and centos 7
 
-#### Note: Before installing the WordPress make sure you have installed the ["php and php-fpm"]("https://github.com/vikasjson/wiki/wiki/Install-Php-7.2") in your server
+#### Note: Before installing the WordPress make sure you have installed the ["php and php-fpm"](https://github.com/vikasjson/wiki/wiki/Install-Php-7.2) in your server
 
 #### Step1: Download the WordPress project form https://wordpress.org using the below command.
 ```
