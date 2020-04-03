@@ -34,3 +34,5 @@ server {
 }
 
 ```
+
+#### Step3: Now type your domain in the browser and /wp-admin to configure the **DB** and **Other Settings**
