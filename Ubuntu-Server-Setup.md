@@ -1,1 +1,1 @@
-#### Setup your own ubuntu server from scretch
+#### Setup your own ubuntu server from scratch
