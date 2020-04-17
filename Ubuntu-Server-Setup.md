@@ -1,0 +1,1 @@
+#### Setup your own ubuntu server from scretch
