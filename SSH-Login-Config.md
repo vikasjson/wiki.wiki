@@ -13,5 +13,5 @@ PasswordAuthentication yes.
 #### For other info follow the below article
 http://ramlaxman.co.in/blog/Creating-aws-instance-and-login-without-pem-with-new-user/
 
-#### For SSH Login timeout follow the below article
+#### For SSH Session timeout follow the below article
 https://www.thegeekdiary.com/centos-rhel-how-to-setup-session-idle-timeout-inactivity-timeout-for-ssh-auto-logout/
