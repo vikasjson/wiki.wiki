@@ -2,6 +2,10 @@
 
 #### Step 2: 
 https://www.metabase.com/docs/latest/operations-guide/running-the-metabase-jar-file.html
+####sheel_script step 3: Download metabase jar file 
+```
+wget https://downloads.metabase.com/v0.35.3/metabase.jar
+```
 
 #### Step 3: Create systemd service
 ```
