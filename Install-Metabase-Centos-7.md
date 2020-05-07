@@ -1,4 +1,7 @@
 #### Step 1: Install java 1.8 or above in your machine before installing the Metabase.
+```
+sudo yum install java-1.8.0-openjdk
+```
 
 #### Step 2: For mode detail Follow the below documentation
 https://www.metabase.com/docs/latest/operations-guide/running-the-metabase-jar-file.html
