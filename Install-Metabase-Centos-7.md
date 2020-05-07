@@ -28,3 +28,26 @@ Group=pulse
 WantedBy=multi-user.target
 
 ```
+#### Step 4: Create nginx conf file
+```
+server {
+ listen  80;
+ server_name    pulse-parcel.yourdomain.com;
+ return         301 https://$server_name$request_uri;
+}
+
+server {
+ include ssl/shoppre;
+ server_name    pulse-parcel.yourdomain.com;
+ client_max_body_size 20M;
+
+  location / {
+    proxy_redirect off;
+    proxy_set_header   X-Real-IP         $remote_addr;
+    proxy_set_header   X-Forwarded-For   $proxy_add_x_forwarded_for;
+    proxy_set_header   X-Forwarded-Proto $scheme;
+    proxy_set_header   Host              $http_host;
+    proxy_pass http://127.0.0.1:3000;
+  }
+}
+```
