@@ -18,13 +18,13 @@ The user table structure has changed.
     but how you do it has changed.
 
 1. Stop mysql:
-   systemctl stop mysqld
+   sudo systemctl stop mysqld
 
 2. Set the mySQL environment option 
-   systemctl set-environment MYSQLD_OPTS="--skip-grant-tables"
+   sudo systemctl set-environment MYSQLD_OPTS="--skip-grant-tables"
 
 3. Start mysql usig the options you just set
-   systemctl start mysqld
+   sudo systemctl start mysqld
 
 4. Login as root
    mysql -u root 
@@ -44,13 +44,13 @@ mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass';
 mysql> quit 
 
 6. Stop mysql
-   systemctl stop mysqld
+   sudo systemctl stop mysqld
 
 7. Unset the mySQL envitroment option so it starts normally next time
-   systemctl unset-environment MYSQLD_OPTS 
+   sudo systemctl unset-environment MYSQLD_OPTS 
 
 8. Start mysql normally:
-   systemctl start mysqld
+   sudo systemctl start mysqld
 
 Try to login using your new password:
 7. mysql -u root -p 
