@@ -1,13 +1,20 @@
 #### Step 1: Install java 1.8 or above in your machine before installing the Metabase.
 
-#### Step 2: 
+#### Step 2: For mode detail Follow the below documentation
 https://www.metabase.com/docs/latest/operations-guide/running-the-metabase-jar-file.html
-####sheel_script step 3: Download metabase jar file 
+
+#### step 3: Download metabase jar file 
 ```
 wget https://downloads.metabase.com/v0.35.3/metabase.jar
 ```
 
-#### Step 3: Create systemd service
+#### step 4: Move metabase.jar from your download location to /usr/bin and give executable permission
+```
+sudo mv metabase.jar /usr/bin
+chmod 777 /usr/bin/metabase.jar
+```
+
+#### Step 5: Create systemd service
 ```
 [Service]
 WorkingDirectory=/home/pulse/clients/shoppre/metabase     // create a working directory for metabase for logs 
@@ -32,7 +39,7 @@ Group=pulse
 WantedBy=multi-user.target
 
 ```
-#### Step 4: Create nginx conf file
+#### Step 6: Create nginx conf file
 ```
 server {
  listen  80;
