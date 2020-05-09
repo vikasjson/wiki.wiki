@@ -6,7 +6,7 @@ sudo wget https://dl.minio.io/server/minio/release/linux-amd64/minio
 sudo chmod +x minio
 ```
 
-Create Systemd file
+#### Create Systemd file
 ```sh
 sudo nano /etc/systemd/system/minio.service
 [Unit]
@@ -28,7 +28,7 @@ Group=pulse
 WantedBy=multi-user.target
 ```
 
-Create nginx file
+#### Create nginx file
 
 ```sh
 sudo nano /etc/nginx/conf.d/staging-minio.shoppre.com.conf
