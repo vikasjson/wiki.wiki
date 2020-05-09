@@ -59,3 +59,13 @@ server {
 sudo systemctl enable minio
 sudo systemctl start minio
 ```
+
+#### Minio ACCESS_KEY and SECRET_KEY
+It will genereate the minio ACCESS_KEY and SECRET_KEY inside your Bucket directory whcih you have Given for file storage. In our case it will be SFS, by default Minio ACCESS_KEY and SECRET_KEY will be minioadmin:minioadmin to chenage it you need to edit this in below location.
+
+```
+nano SFS/.minio.sys/config/config.json
+```
+and the ACCESS_KEY and SECRET_KEY as per you and use same for login.
+
+Thank You
