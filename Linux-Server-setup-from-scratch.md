@@ -164,7 +164,7 @@ sudo yum repolist enabled | grep "mysql.-community."
 sudo yum install mysql-community-server -y
 ```
 **31: start mysqld**
-``sh
+```sh
 sudo service mysqld start
 ```
 
