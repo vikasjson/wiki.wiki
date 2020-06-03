@@ -3,7 +3,7 @@
 sudo yum install java-1.8.0-openjdk
 ```
 
-#### Step 2: For mode detail Follow the below documentation
+#### Step 2: For more detail Follow the below documentation
 https://www.metabase.com/docs/latest/operations-guide/running-the-metabase-jar-file.html
 
 #### step 3: Download metabase jar file 
