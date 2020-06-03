@@ -30,13 +30,6 @@ StandardError=syslog
 SyslogIdentifier=shoppre_metabase
 User=pulse
 Group=pulse
-#Environment="MB_DB_TYPE=mysql"
-#Environment="MB_DB_DBNAME=shoppre_metabase"
-#Environment="MB_DB_PORT=3306"
-#Environment="MB_DB_USER=shoppre_metabase"
-#Environment="MB_DB_PASS=Easy@2020"
-#Environment="MB_DB_HOST=localhost"
-
 
 [Install]
 WantedBy=multi-user.target
