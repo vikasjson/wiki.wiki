@@ -1,8 +1,6 @@
-````
 sudo nano .my.cnf
 
-## add following configuration to it
-
+````
 [mysql]
 host=
 user=backup
@@ -12,13 +10,12 @@ password='abcd@'
 host=
 user=backup
 password='abcd@'
----------------------------------------------
+````
+
 
 cd ~
 cd shoppre/scripts/
 sudo nano live_mysql.sh
-
-## add following commands into it
 
 ````
 mysqldump shoppreparcels_parcel --ignore-table={shoppreparcels_parcel.logs,shoppreparcels_parcel.email_logs,shoppreparcels_parcel.socket_sessions} | gzip > /home/pulse/shoppre/scripts/mysqlBa$
@@ -32,7 +29,9 @@ sudo find /home/pulse/shoppre/scripts/mysqlBackup/courier/ -type f -mtime +3 -ex
 sudo find /home/pulse/shoppre/scripts/mysqlBackup/login/ -type f -mtime +3 -exec rm -rf {} \;
 
 ````
+
 crontab -e
+````
 
 add cron for this script live_mysql.sh for every hour
 
