@@ -1,5 +1,9 @@
 ###login to server with pem file run this script for pulse user and disable root
 
+````
+ssh -i ".pem file" centos@Pubip
+````
+
 sudo nano pulseinstall.sh
 
 ````
@@ -13,6 +17,11 @@ sudo sed -i 's/PasswordAuthentication no/PasswordAuthentication yes/g' /etc/ssh$
 sudo systemctl restart sshd
 sudo systemctl status sshd
 
+````
+
+````
+sudo chmod +x  pulseinstall.sh
+./pulseinstall.sh
 ````
 
 ##while running script give password
