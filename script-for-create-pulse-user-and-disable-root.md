@@ -22,6 +22,9 @@ sudo systemctl status sshd
 ````
 sudo chmod +x  pulseinstall.sh
 ./pulseinstall.sh
+
+ssh pulse@PubIPaddr
+Password: give password
 ````
 
 ##while running script give password
