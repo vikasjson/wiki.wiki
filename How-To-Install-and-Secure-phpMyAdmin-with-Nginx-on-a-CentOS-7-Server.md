@@ -58,4 +58,9 @@ sudo systemctl restart nginx
 
 #### Step 5: Goto browser and type your domain like https://server_domain_or_IP/phpMyAdmin and check phpMyAdmin.
 
+#### Step 6: To Increase file upload size and request time please follow the below Docs.
+```
+https://stackoverflow.com/questions/38626400/phpmyadmin-import-file-size-2m-limit
+```
+
 #### Thanks
