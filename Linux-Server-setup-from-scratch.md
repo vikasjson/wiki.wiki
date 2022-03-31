@@ -163,6 +163,12 @@ sudo yum repolist enabled | grep "mysql.-community."
 ```sh
 sudo yum install mysql-community-server -y
 ```
+#### Note: If you got an error for the GPG Key Verification failure then run the below command
+
+```
+sudo rpm --import https://repo.mysql.com/RPM-GPG-KEY-mysql-2022
+```
+
 **31: start mysqld**
 ```sh
 sudo service mysqld start
