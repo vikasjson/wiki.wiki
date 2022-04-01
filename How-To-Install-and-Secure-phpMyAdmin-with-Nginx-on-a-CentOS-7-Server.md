@@ -1,6 +1,7 @@
 ```
 Before installing the ""phpMyAdmin"" ensure that php and php-fpm
 is installed to your server
+[Follow this Link](https://github.com/vikasjson/wiki/wiki/Install-Php-7.2)
 ``` 
 
 
