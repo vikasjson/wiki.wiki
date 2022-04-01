@@ -1,8 +1,8 @@
 ```
 Before installing the ""phpMyAdmin"" ensure that php and php-fpm
 is installed to your server
-[Follow this Link](https://github.com/vikasjson/wiki/wiki/Install-Php-7.2)
 ``` 
+[Follow this Link](https://github.com/vikasjson/wiki/wiki/Install-Php-7.2)
 
 
 #### Step 1: Install Extra Packages for Enterprise Linux.
