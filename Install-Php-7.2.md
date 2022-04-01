@@ -58,6 +58,16 @@ Zend Engine v3.2.0, Copyright (c) 1998-2018 Zend Technologies
 #### Install Php-fpm
 
 ``` sudo yum --enablerepo=remi-php72 install php-fpm ```
+#### Start php-fpm service
+``` sudo systemctl start php-fpm ```
+#### Check php-fpm Status
+``` sudo systemctl status php-fpm ```
+#### Enable php-fpm service
+``` sudo systemctl enable php-fpm ```
+#### Restart php-fpm servivce
+``` sudo systemctl restart php-fpm ```
+#### Again Check php-fpm Status
+``` sudo systemctl status php-fpm ```
 
 #### Install Composer - Prefer the below article
 ```
