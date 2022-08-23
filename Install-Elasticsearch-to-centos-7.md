@@ -65,3 +65,7 @@ curl -X GET "localhost:9200/?pretty"
 }
 ```
 
+
+#### For specific version of elasticsearch with rpm follow the below link
+
+https://www.elastic.co/guide/en/elasticsearch/reference/7.8/rpm.html
