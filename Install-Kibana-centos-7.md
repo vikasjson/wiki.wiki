@@ -33,3 +33,8 @@ sudo systemctl enable kibana
 sudo systemctl start kibana
 ```
 ##### The kibana has been successfully installed and running on your CentOS or RHEL system.
+
+
+#### For Specfic Version Of Kibana Follow the below link
+
+https://www.elastic.co/guide/en/kibana/7.8/rpm.html
