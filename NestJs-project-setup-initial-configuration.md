@@ -1,9 +1,9 @@
 Nest Js project configuration
 
--[] Prisma
--[] Rxjs
--[] Jest
--[] Rate-limit(rate-limiter-flexible)
+- Prisma
+- Rxjs
+- Jest
+- Rate-limit(rate-limiter-flexible)
 - Lodash
 - Swagger
 - Eslint/Tslint
